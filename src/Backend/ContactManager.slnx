@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ContactManager.Api/ContactManager.Api.csproj" />
+  <Project Path="ContactManager.Core/ContactManager.Core.csproj" />
+  <Project Path="ContactManager.Infra/ContactManager.Infra.csproj" />
+</Solution>
