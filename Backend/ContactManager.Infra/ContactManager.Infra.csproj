@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\ContactManager.Core\ContactManager.Core.csproj" />
+    <ProjectReference Include="..\Backend\ContactManager.Core\ContactManager.Core.csproj" />
   </ItemGroup>
 
   <ItemGroup>
